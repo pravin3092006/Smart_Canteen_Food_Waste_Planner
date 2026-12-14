@@ -1,0 +1,8 @@
+# Optional Python reference environment for offline ML notebook verification
+# (Note: The integrated application executes all ML, censoring, and simulation
+# pipelines directly in TypeScript/Node.js + SQLite for zero-dependency execution.)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pandas>=2.2.0
+numpy>=2.1.0
+scikit-learn>=1.5.0

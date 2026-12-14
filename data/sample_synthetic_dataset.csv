@@ -1,0 +1,11 @@
+service_date,meal_slot,item_id,units_prepared,units_sold,leftover_units,other_disposal,price_band,event_flag,day_type,weather,is_closure_day
+2026-12-11,Breakfast,ITM-01,120,115,5,0,Economy,0,Weekday,Clear,0
+2026-12-11,Breakfast,ITM-02,95,95,0,0,Standard,0,Weekday,Clear,0
+2026-12-11,Breakfast,ITM-03,85,72,13,0,Standard,0,Weekday,Clear,0
+2026-12-11,Lunch,ITM-04,132,126,6,0,Premium,0,Weekday,Clear,0
+2026-12-11,Lunch,ITM-05,112,112,0,0,Premium,0,Weekday,Clear,0
+2026-12-11,Lunch,ITM-06,90,78,12,0,Standard,0,Weekday,Clear,0
+2026-12-11,Snacks,ITM-07,75,69,6,0,Standard,0,Weekday,Clear,0
+2026-12-11,Snacks,ITM-08,150,144,6,0,Economy,0,Weekday,Clear,0
+2026-12-11,Breakfast,ITM-09,122,118,4,0,Economy,0,Weekday,Clear,0
+2026-12-11,Snacks,ITM-10,70,58,12,0,Economy,0,Weekday,Clear,0
